@@ -1,0 +1,17 @@
+# datasets and model weights are not tracked
+dataset/
+data/
+training_set/
+validation_set/
+test_set/
+cleaned_dataset/
+*.pth
+*.pt
+*.ckpt
+# notebooks and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
